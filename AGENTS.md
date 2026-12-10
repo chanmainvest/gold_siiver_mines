@@ -21,6 +21,14 @@ https://chanmainvest.github.io/gold_siiver_mines/.
   Nominatim usage policy) → `python3 scripts/write_coords_csv.py` regenerates
   `data/mine_coordinates.csv` → re-run the spreadsheet build to bake in
   `latitude`/`longitude`
+- Watch for new filings: `python3 scripts/monitor_filings.py` polls SEC EDGAR
+  for new 10-K / 10-Q / 40-F / 20-F / 6-K filings and downloads them into
+  `reports/<TICKER>/` (deterministic, no LLM). State lives in
+  `data/filings_ledger.json`; the first run seeds the ledger and downloads
+  nothing. Coverage: 74 of 209 companies matched to an EDGAR CIK (US-listed
+  and 40-F/6-K filers); ASX / HKEX / TSX-only names do not file on EDGAR and
+  stay manual. SEC blocks User-Agents containing a `(+https://...)` suffix —
+  keep the script's plain descriptive UA.
 
 Full rebuild pipeline (ETF holdings → extraction → financials → build → site):
 `skills/miners-database/SKILL.md`.

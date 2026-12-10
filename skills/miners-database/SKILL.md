@@ -82,6 +82,34 @@ financials. Everything is derived from published annual reports — no estimates
   both run the incremental fetch + `build_website.py` and push, so Pages
   redeploys with fresh charts.
 
+## Filing monitor (quarterly / annual updates, no LLM)
+
+- `scripts/monitor_filings.py` polls SEC EDGAR's submissions API for the
+  companies in `data/webapp/companies.json` (ticker → CIK from EDGAR's
+  `company_tickers.json`, cached in `data/edgar_company_tickers.json`; a match
+  is accepted only when the EDGAR registrant name shares a distinctive token
+  with our company name — TSX/ASX ticker collisions are reported as
+  "ambiguous", never guessed). Watched forms: 10-K, 10-Q, 40-F, 20-F, 6-K
+  (+ amendments). State: `data/filings_ledger.json` (accession numbers seen
+  per company); run summary: `data/filings_last_run.json`.
+- The first run **seeds** the ledger with current filings and downloads
+  nothing; later runs download only genuinely new filings into
+  `reports/<TICKER>/` — the primary document as filed (.htm) plus a
+  tag-stripped .txt (the extractor reads plain text; EDGAR's raw submission
+  files embed HTML it cannot parse). `--download-since YYYY-MM-DD` at seed
+  time also pulls recent filings; `--dry-run` reports without downloading.
+- Deterministic financials chain (all repo-relative paths; working files in
+  `data/`): `fetch_prices.py` → `fix_prices.py` (splits FX into
+  `data/fx_raw.json`) → `extract_fundamentals.py` (regex extraction from
+  `reports/` → `data/fundamentals_raw.json`) → `build_financials_csv.py`
+  (→ `data/company_financials_partial.csv`) → spreadsheet/site rebuild.
+- Guardrails: the extractor was tuned on annual reports — on quarterly
+  statements it gets most core fields but can miss or mis-pick some (QA with
+  `scripts/qa_fundamentals.py`); never overwrite an existing non-null value
+  with a null or an implausible jump without flagging it. Mine-level
+  quarterly data (per-mine production, AISC from MD&A) is NOT covered by the
+  deterministic chain — reserves/resources only update from annual reports.
+
 ## Sheet join keys (for the ETF → miner → mine → royalty chain)
 
 - `ETF Holdings.company_ticker` → `Companies` / `Mines` (by company)

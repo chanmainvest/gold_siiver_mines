@@ -10,11 +10,11 @@ try:
 except Exception:
     PT = timezone.utc
 
-BASE = 'REPO'
-rows = json.load(open(os.path.join(BASE, 'webapp-data/companies.json')))['rows']
-prices = json.load(open(os.path.join(BASE, 'prices_raw.json')))
-fx = json.load(open(os.path.join(BASE, 'fx_raw.json')))
-fund = json.load(open(os.path.join(BASE, 'fundamentals_raw.json')))
+BASE = REPO
+rows = json.load(open(os.path.join(BASE, 'data', 'webapp', 'companies.json')))['rows']
+prices = json.load(open(os.path.join(BASE, 'data', 'prices_raw.json')))
+fx = json.load(open(os.path.join(BASE, 'data', 'fx_raw.json')))
+fund = json.load(open(os.path.join(BASE, 'data', 'fundamentals_raw.json')))
 
 def usd_per_unit(cur):
     """USD per 1 unit of cur, using fx_raw (<CUR>USD=X quotes)."""
@@ -196,7 +196,7 @@ for r in rows:
 cols = ['ticker','company','price_usd','price_as_of','market_cap_usd','shares_outstanding',
         'revenue_usd','ebitda_usd','net_income_usd','total_debt_usd','cash_usd','net_debt_usd',
         'fiscal_year','financial_source','notes']
-with open(os.path.join(BASE, 'company_financials_partial.csv'), 'w', newline='') as fh:
+with open(os.path.join(BASE, 'data', 'company_financials_partial.csv'), 'w', newline='') as fh:
     w = csv.DictWriter(fh, fieldnames=cols, extrasaction='ignore')
     w.writeheader()
     w.writerows(out_rows)

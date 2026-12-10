@@ -4,8 +4,8 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 """Re-fetch prices with corrected symbols; move FX to separate file."""
 import json, time, urllib.request, urllib.parse, os
 
-BASE = 'REPO'
-d = json.load(open(os.path.join(BASE, 'prices_raw.json')))
+BASE = REPO
+d = json.load(open(os.path.join(BASE, 'data', 'prices_raw.json')))
 
 # separate FX entries (keys are 3-letter currency codes) from company entries
 fx_keys = ['CAD','AUD','GBP','EUR','MXN','KRW','IDR','PHP','BRL','CLP','PEN','ZAR','TRY','SEK','PLN','HKD','SGD','CNY','JPY','CHF']
@@ -13,7 +13,7 @@ fx = {}
 for k in fx_keys:
     if k in d and d[k].get('symbol', '').endswith('USD=X'):
         fx[k] = d.pop(k)
-json.dump(fx, open(os.path.join(BASE, 'fx_raw.json'), 'w'), indent=1)
+json.dump(fx, open(os.path.join(BASE, 'data', 'fx_raw.json'), 'w'), indent=1)
 print('fx saved:', {k: v.get('price') for k, v in fx.items() if v.get('price')})
 
 REFETCH = {
@@ -58,6 +58,6 @@ for tick, sym in REFETCH.items():
             break
     time.sleep(1)
 
-json.dump(d, open(os.path.join(BASE, 'prices_raw.json'), 'w'), indent=1)
+json.dump(d, open(os.path.join(BASE, 'data', 'prices_raw.json'), 'w'), indent=1)
 ok = sum(1 for v in d.values() if v.get('price'))
 print(f'DONE: {ok}/{len(d)} with prices')

@@ -7,7 +7,7 @@ section's units/currency, so MDA highlights (millions) can't mix with
 statement values (thousands)."""
 import json, os, re
 
-BASE = 'REPO'
+BASE = REPO
 REPORTS = os.path.join(BASE, 'reports')
 
 CUR_MAP = [
@@ -601,7 +601,7 @@ def extract(folder):
     return best
 
 def main():
-    rows = json.load(open(os.path.join(BASE, 'webapp-data/companies.json')))['rows']
+    rows = json.load(open(os.path.join(BASE, 'data', 'webapp', 'companies.json')))['rows']
     folders = {f.lower(): f for f in os.listdir(REPORTS)}
     def find_folder(stem):
         first = stem.split(',')[0].strip().lower()
@@ -633,9 +633,9 @@ def main():
         except Exception as e:
             out[key] = {'company': r['Company'], 'error': 'extract failed: %s' % e}
         if (i + 1) % 10 == 0:
-            json.dump(out, open(os.path.join(BASE, 'fundamentals_raw.json'), 'w'), indent=1)
+            json.dump(out, open(os.path.join(BASE, 'data', 'fundamentals_raw.json'), 'w'), indent=1)
             print(f'{i+1}/{len(rows)} done', flush=True)
-    json.dump(out, open(os.path.join(BASE, 'fundamentals_raw.json'), 'w'), indent=1)
+    json.dump(out, open(os.path.join(BASE, 'data', 'fundamentals_raw.json'), 'w'), indent=1)
     n = sum(1 for v in out.values() if v.get('revenue') is not None)
     print('revenue extracted: %d/%d' % (n, len(out)))
 

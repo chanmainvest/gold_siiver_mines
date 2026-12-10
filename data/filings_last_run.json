@@ -1,0 +1,813 @@
+{
+ "run_at": "2026-12-10T07:47:23+00:00",
+ "mode": "incremental",
+ "dry_run": false,
+ "matched": 74,
+ "unmatched": [
+  {
+   "company": "Korea Zinc Co., Ltd.",
+   "tickers": "010130",
+   "candidates": []
+  },
+  {
+   "company": "Zhaojin Mining Industry Company Limited",
+   "tickers": "1818",
+   "candidates": []
+  },
+  {
+   "company": "China Gold International Resources Corp. Ltd.",
+   "tickers": "2099",
+   "candidates": []
+  },
+  {
+   "company": "Zijin Gold International Company Limited",
+   "tickers": "2259",
+   "candidates": []
+  },
+  {
+   "company": "Zijin Mining Group Company Limited",
+   "tickers": "2899",
+   "candidates": []
+  },
+  {
+   "company": "Tongguan Gold Group Limited",
+   "tickers": "340",
+   "candidates": []
+  },
+  {
+   "company": "Wanguo Gold Group Limited",
+   "tickers": "3939",
+   "candidates": []
+  },
+  {
+   "company": "Chifeng Jilong Gold Mining Co., Ltd.",
+   "tickers": "6693,600988",
+   "candidates": []
+  },
+  {
+   "company": "GT Gold Holdings Limited",
+   "tickers": "8299",
+   "candidates": []
+  },
+  {
+   "company": "Aftermath Silver Ltd.",
+   "tickers": "AAG",
+   "candidates": []
+  },
+  {
+   "company": "AbraSilver Resource Corp.",
+   "tickers": "ABRA,ABBRF",
+   "candidates": []
+  },
+  {
+   "company": "Silver Mountain Resources Inc.",
+   "tickers": "AGMR",
+   "candidates": []
+  },
+  {
+   "company": "Altius Minerals Corporation",
+   "tickers": "ALS.TO",
+   "candidates": []
+  },
+  {
+   "company": "Aurelia Metals Limited",
+   "tickers": "AMI",
+   "candidates": []
+  },
+  {
+   "company": "PT Amman Mineral Internasional Tbk",
+   "tickers": "AMMN",
+   "candidates": []
+  },
+  {
+   "company": "Andean Precious Metals Corp.",
+   "tickers": "APM",
+   "candidates": []
+  },
+  {
+   "company": "Apex Mining Co., Inc.",
+   "tickers": "APX",
+   "candidates": []
+  },
+  {
+   "company": "Artemis Gold Inc.",
+   "tickers": "ARTG",
+   "candidates": []
+  },
+  {
+   "company": "Asante Gold Corporation",
+   "tickers": "ASE",
+   "candidates": []
+  },
+  {
+   "company": "Andean Silver Limited",
+   "tickers": "ASL",
+   "candidates": []
+  },
+  {
+   "company": "Antipa Minerals Limited",
+   "tickers": "AZY",
+   "candidates": []
+  },
+  {
+   "company": "Black Cat Syndicate Limited",
+   "tickers": "BC8",
+   "candidates": []
+  },
+  {
+   "company": "BMC Minerals Ltd.",
+   "tickers": "BMC",
+   "candidates": []
+  },
+  {
+   "company": "Bunker Hill Mining Corp.",
+   "tickers": "BNKR",
+   "candidates": []
+  },
+  {
+   "company": "Boliden AB (publ)",
+   "tickers": "BOL",
+   "candidates": []
+  },
+  {
+   "company": "PT Bumi Resources Minerals Tbk",
+   "tickers": "BRMS",
+   "candidates": []
+  },
+  {
+   "company": "Brightstar Resources Limited",
+   "tickers": "BTR",
+   "candidates": []
+  },
+  {
+   "company": "Banyan Gold Corp.",
+   "tickers": "BYN,BYAGF",
+   "candidates": []
+  },
+  {
+   "company": "Chesapeake Gold Corp.",
+   "tickers": "CKG",
+   "candidates": []
+  },
+  {
+   "company": "Capricorn Metals Ltd",
+   "tickers": "CMM",
+   "candidates": []
+  },
+  {
+   "company": "CNMC Goldmine Holdings Limited",
+   "tickers": "5TP,CNMC.SI",
+   "candidates": []
+  },
+  {
+   "company": "Copper Fox Metals Inc.",
+   "tickers": "CUU",
+   "candidates": []
+  },
+  {
+   "company": "Catalyst Metals Limited",
+   "tickers": "CYL",
+   "candidates": []
+  },
+  {
+   "company": "DPM Metals Inc.",
+   "tickers": "DPM",
+   "candidates": []
+  },
+  {
+   "company": "Discovery Silver Corp.",
+   "tickers": "DSV",
+   "candidates": []
+  },
+  {
+   "company": "Dateline Resources Limited",
+   "tickers": "DTR",
+   "candidates": []
+  },
+  {
+   "company": "Endeavour Mining plc",
+   "tickers": "EDV",
+   "candidates": []
+  },
+  {
+   "company": "PT Merdeka Gold Resources Tbk",
+   "tickers": "EMAS",
+   "candidates": []
+  },
+  {
+   "company": "EMX Royalty Corporation",
+   "tickers": "EMX",
+   "candidates": []
+  },
+  {
+   "company": "Founders Metals Inc.",
+   "tickers": "FDR,FDMIF,9DLO",
+   "candidates": []
+  },
+  {
+   "company": "Firefinch Limited",
+   "tickers": "FFX",
+   "candidates": []
+  },
+  {
+   "company": "Sailfish Royalty Corp.",
+   "tickers": "FISH",
+   "candidates": []
+  },
+  {
+   "company": "Future Mineral Resources Inc.",
+   "tickers": "FMR",
+   "candidates": []
+  },
+  {
+   "company": "Falco Resources Ltd.",
+   "tickers": "FPC",
+   "candidates": []
+  },
+  {
+   "company": "Fresnillo plc",
+   "tickers": "FRES",
+   "candidates": []
+  },
+  {
+   "company": "Forrestania Resources Limited",
+   "tickers": "FRS",
+   "candidates": []
+  },
+  {
+   "company": "G3 Goldfields Inc.",
+   "tickers": "GTRE",
+   "candidates": []
+  },
+  {
+   "company": "GoGold Resources Inc.",
+   "tickers": "GGD",
+   "candidates": []
+  },
+  {
+   "company": "Greatland Resources Limited",
+   "tickers": "GGP",
+   "candidates": []
+  },
+  {
+   "company": "Genesis Minerals Limited",
+   "tickers": "GMD",
+   "candidates": []
+  },
+  {
+   "company": "G Mining Ventures Corp.",
+   "tickers": "GMIN",
+   "candidates": []
+  },
+  {
+   "company": "Goldsky Resources Corp.",
+   "tickers": "GSKR",
+   "candidates": []
+  },
+  {
+   "company": "Guanajuato Silver Company Ltd.",
+   "tickers": "GSVR",
+   "candidates": []
+  },
+  {
+   "company": "Hemlo Mining Corp.",
+   "tickers": "HMMC",
+   "candidates": []
+  },
+  {
+   "company": "Hochschild Mining PLC",
+   "tickers": "HOC",
+   "candidates": []
+  },
+  {
+   "company": "Heliostar Metals Ltd.",
+   "tickers": "HSTR,HSTXF,RGG1",
+   "candidates": []
+  },
+  {
+   "company": "IMPACT Silver Corp.",
+   "tickers": "IPT",
+   "candidates": []
+  },
+  {
+   "company": "Jaguar Mining Inc.",
+   "tickers": "JAG",
+   "candidates": []
+  },
+  {
+   "company": "Kingsgate Consolidated Limited",
+   "tickers": "KCN",
+   "candidates": []
+  },
+  {
+   "company": "KGHM Polska Mied\u017a S.A.",
+   "tickers": "KGH,KGH.WA",
+   "candidates": []
+  },
+  {
+   "company": "K92 Mining Inc.",
+   "tickers": "KNT",
+   "candidates": []
+  },
+  {
+   "company": "Liberty Gold Corp.",
+   "tickers": "LGD,LGDTF",
+   "candidates": []
+  },
+  {
+   "company": "Luca Mining Corp.",
+   "tickers": "LUCA",
+   "candidates": []
+  },
+  {
+   "company": "Lundin Gold Inc.",
+   "tickers": "LUG",
+   "candidates": []
+  },
+  {
+   "company": "MAG Silver Corp.",
+   "tickers": "MAG",
+   "candidates": []
+  },
+  {
+   "company": "Mining Americas Inc.",
+   "tickers": "MAI",
+   "candidates": []
+  },
+  {
+   "company": "Montage Gold Corp.",
+   "tickers": "MAU",
+   "candidates": []
+  },
+  {
+   "company": "Meeka Metals Limited",
+   "tickers": "MEK",
+   "candidates": []
+  },
+  {
+   "company": "Minera Frisco, S.A.B. de C.V.",
+   "tickers": "MFRISCO",
+   "candidates": []
+  },
+  {
+   "company": "Minerals 260 Limited",
+   "tickers": "MI6",
+   "candidates": []
+  },
+  {
+   "company": "Manuka Resources Limited",
+   "tickers": "MKR",
+   "candidates": []
+  },
+  {
+   "company": "Meridian Mining plc",
+   "tickers": "MNO",
+   "candidates": []
+  },
+  {
+   "company": "NorthIsle Copper and Gold Inc.",
+   "tickers": "NCX",
+   "candidates": []
+  },
+  {
+   "company": "NexGold Mining Corp.",
+   "tickers": "NEXG,NXGCF",
+   "candidates": []
+  },
+  {
+   "company": "New Gold Inc.",
+   "tickers": "NGD",
+   "candidates": []
+  },
+  {
+   "company": "NorthX Nickel Corp.",
+   "tickers": "NIX",
+   "candidates": []
+  },
+  {
+   "company": "Northern Star Resources Ltd",
+   "tickers": "NST",
+   "candidates": []
+  },
+  {
+   "company": "Ora Banda Mining Ltd",
+   "tickers": "OBM",
+   "candidates": []
+  },
+  {
+   "company": "Orla Mining Ltd.",
+   "tickers": "OLA",
+   "candidates": []
+  },
+  {
+   "company": "Omai Gold Mines Corp.",
+   "tickers": "OMG",
+   "candidates": []
+  },
+  {
+   "company": "Orezone Gold Corporation",
+   "tickers": "ORE",
+   "candidates": []
+  },
+  {
+   "company": "Pan African Resources PLC",
+   "tickers": "PAF,PAN",
+   "candidates": []
+  },
+  {
+   "company": "Industrias Pe\u00f1oles, S.A.B. de C.V.",
+   "tickers": "PE&OLES",
+   "candidates": []
+  },
+  {
+   "company": "Polyus PJSC",
+   "tickers": "PLZL",
+   "candidates": []
+  },
+  {
+   "company": "PT J Resources Asia Pasifik Tbk",
+   "tickers": "PSAB",
+   "candidates": []
+  },
+  {
+   "company": "Philex Mining Corporation",
+   "tickers": "PX",
+   "candidates": []
+  },
+  {
+   "company": "Ramelius Resources Limited",
+   "tickers": "RMS",
+   "candidates": []
+  },
+  {
+   "company": "Regis Resources Limited",
+   "tickers": "RRL",
+   "candidates": []
+  },
+  {
+   "company": "St Barbara Limited",
+   "tickers": "SBM",
+   "candidates": []
+  },
+  {
+   "company": "Santacruz Silver Mining Ltd.",
+   "tickers": "SCZ",
+   "candidates": []
+  },
+  {
+   "company": "Snowline Gold Corp.",
+   "tickers": "SGD,SNWGF",
+   "candidates": []
+  },
+  {
+   "company": "Silver Tiger Metals Inc.",
+   "tickers": "SLVR",
+   "candidates": []
+  },
+  {
+   "company": "Santana Minerals Limited",
+   "tickers": "SMI",
+   "candidates": []
+  },
+  {
+   "company": "Sotkamo Silver AB",
+   "tickers": "SOSI,SOSI1",
+   "candidates": []
+  },
+  {
+   "company": "Silver Mines Limited",
+   "tickers": "SVL",
+   "candidates": []
+  },
+  {
+   "company": "Silver Storm Mining Ltd.",
+   "tickers": "SVRS",
+   "candidates": []
+  },
+  {
+   "company": "Talamore Mining Corp.",
+   "tickers": "TALA",
+   "candidates": []
+  },
+  {
+   "company": "Thesis Gold & Silver Inc.",
+   "tickers": "TAU",
+   "candidates": []
+  },
+  {
+   "company": "Turaco Gold Limited",
+   "tickers": "TCG,TCGDF",
+   "candidates": []
+  },
+  {
+   "company": "Troilus Gold Corp.",
+   "tickers": "TLG,CHXMF,CM5R",
+   "candidates": []
+  },
+  {
+   "company": "T\u00fcrk Alt\u0131n \u0130\u015fletmeleri A.\u015e.",
+   "tickers": "TRALT,KOZAL",
+   "candidates": []
+  },
+  {
+   "company": "TR Anadolu Metal Madencilik \u0130\u015fletmeleri A.\u015e.",
+   "tickers": "TRMET,KOZAA",
+   "candidates": []
+  },
+  {
+   "company": "Tudor Gold Corp.",
+   "tickers": "TUD",
+   "candidates": []
+  },
+  {
+   "company": "Vault Minerals Limited",
+   "tickers": "VAU",
+   "candidates": []
+  },
+  {
+   "company": "Valor Gold Corp.",
+   "tickers": "VGC",
+   "candidates": []
+  },
+  {
+   "company": "Victoria Gold Corp.",
+   "tickers": "VGCX",
+   "candidates": []
+  },
+  {
+   "company": "Volcan Compa\u00f1\u00eda Minera S.A.A.",
+   "tickers": "VOLCABC1",
+   "candidates": []
+  },
+  {
+   "company": "West African Resources Limited",
+   "tickers": "WAF",
+   "candidates": []
+  },
+  {
+   "company": "Wesdome Gold Mines Ltd.",
+   "tickers": "WDO",
+   "candidates": []
+  },
+  {
+   "company": "Westgold Resources Limited",
+   "tickers": "WGX",
+   "candidates": []
+  }
+ ],
+ "ambiguous": [
+  {
+   "company": "Alkane Resources Ltd",
+   "tickers": "ALK",
+   "candidates": [
+    {
+     "ticker": "ALK",
+     "edgar_title": "ALASKA AIR GROUP, INC."
+    }
+   ]
+  },
+  {
+   "company": "PT Archi Indonesia Tbk",
+   "tickers": "ARCI",
+   "candidates": [
+    {
+     "ticker": "ARCI",
+     "edgar_title": "Archimedes Tech SPAC Partners III Co."
+    }
+   ]
+  },
+  {
+   "company": "AusGold Limited",
+   "tickers": "AUC",
+   "candidates": [
+    {
+     "ticker": "AUC",
+     "edgar_title": "ATIF Holdings Ltd"
+    }
+   ]
+  },
+  {
+   "company": "Bellevue Gold Limited",
+   "tickers": "BGL",
+   "candidates": [
+    {
+     "ticker": "BGL",
+     "edgar_title": "Blue Gold Ltd"
+    }
+   ]
+  },
+  {
+   "company": "Benz Mining Corp",
+   "tickers": "BNZ,BZ,1VU",
+   "candidates": [
+    {
+     "ticker": "BZ",
+     "edgar_title": "Kanzhun Ltd"
+    }
+   ]
+  },
+  {
+   "company": "Blackrock Silver Corp.",
+   "tickers": "BRC",
+   "candidates": [
+    {
+     "ticker": "BRC",
+     "edgar_title": "BRADY CORP"
+    }
+   ]
+  },
+  {
+   "company": "Dolly Varden Silver Corporation",
+   "tickers": "DV",
+   "candidates": [
+    {
+     "ticker": "DV",
+     "edgar_title": "DoubleVerify Holdings, Inc."
+    }
+   ]
+  },
+  {
+   "company": "Emerald Resources NL",
+   "tickers": "EMR",
+   "candidates": [
+    {
+     "ticker": "EMR",
+     "edgar_title": "EMERSON ELECTRIC CO"
+    }
+   ]
+  },
+  {
+   "company": "Evolution Mining Limited",
+   "tickers": "EVN",
+   "candidates": [
+    {
+     "ticker": "EVN",
+     "edgar_title": "Eaton Vance Municipal Income Trust"
+    }
+   ]
+  },
+  {
+   "company": "First Mining Gold Corp.",
+   "tickers": "FF",
+   "candidates": [
+    {
+     "ticker": "FF",
+     "edgar_title": "FutureFuel Corp."
+    }
+   ]
+  },
+  {
+   "company": "LunR Royalties Corp.",
+   "tickers": "LUNR",
+   "candidates": [
+    {
+     "ticker": "LUNR",
+     "edgar_title": "Intuitive Machines, Inc."
+    }
+   ]
+  },
+  {
+   "company": "Mineros S.A.",
+   "tickers": "MSA",
+   "candidates": [
+    {
+     "ticker": "MSA",
+     "edgar_title": "MSA Safety Inc"
+    }
+   ]
+  },
+  {
+   "company": "New Murchison Gold Limited",
+   "tickers": "NMG",
+   "candidates": [
+    {
+     "ticker": "NMG",
+     "edgar_title": "Nouveau Monde Graphite Inc."
+    }
+   ]
+  },
+  {
+   "company": "Orogen Royalties Inc.",
+   "tickers": "OGN",
+   "candidates": [
+    {
+     "ticker": "OGN",
+     "edgar_title": "Organon & Co."
+    }
+   ]
+  },
+  {
+   "company": "Osisko Metals Incorporated",
+   "tickers": "OM",
+   "candidates": [
+    {
+     "ticker": "OM",
+     "edgar_title": "Outset Medical, Inc."
+    }
+   ]
+  },
+  {
+   "company": "Predictive Discovery Limited",
+   "tickers": "PDI",
+   "candidates": [
+    {
+     "ticker": "PDI",
+     "edgar_title": "PIMCO Dynamic Income Fund"
+    }
+   ]
+  },
+  {
+   "company": "Panoro Minerals Ltd.",
+   "tickers": "PML",
+   "candidates": [
+    {
+     "ticker": "PML",
+     "edgar_title": "PIMCO MUNICIPAL INCOME FUND II"
+    }
+   ]
+  },
+  {
+   "company": "Pantoro Gold Limited",
+   "tickers": "PNR",
+   "candidates": [
+    {
+     "ticker": "PNR",
+     "edgar_title": "PENTAIR plc"
+    }
+   ]
+  },
+  {
+   "company": "Perseus Mining Limited",
+   "tickers": "PRU",
+   "candidates": [
+    {
+     "ticker": "PRU",
+     "edgar_title": "PRUDENTIAL FINANCIAL INC"
+    }
+   ]
+  },
+  {
+   "company": "Resolute Mining Limited",
+   "tickers": "RSG",
+   "candidates": [
+    {
+     "ticker": "RSG",
+     "edgar_title": "REPUBLIC SERVICES, INC."
+    }
+   ]
+  },
+  {
+   "company": "Sandstorm Gold Ltd.",
+   "tickers": "SAND,SSL",
+   "candidates": [
+    {
+     "ticker": "SSL",
+     "edgar_title": "SASOL LTD"
+    }
+   ]
+  },
+  {
+   "company": "Sierra Madre Gold and Silver Ltd.",
+   "tickers": "SM",
+   "candidates": [
+    {
+     "ticker": "SM",
+     "edgar_title": "SM Energy Co"
+    }
+   ]
+  },
+  {
+   "company": "Torex Gold Resources Inc.",
+   "tickers": "TXG",
+   "candidates": [
+    {
+     "ticker": "TXG",
+     "edgar_title": "10x Genomics, Inc."
+    }
+   ]
+  },
+  {
+   "company": "Unico Silver Limited",
+   "tickers": "USL",
+   "candidates": [
+    {
+     "ticker": "USL",
+     "edgar_title": "United States 12 Month Oil Fund, LP"
+    }
+   ]
+  },
+  {
+   "company": "Valterra Platinum Limited",
+   "tickers": "VAL,VALT",
+   "candidates": [
+    {
+     "ticker": "VAL",
+     "edgar_title": "Valaris Ltd"
+    }
+   ]
+  }
+ ],
+ "new_filings": [],
+ "downloaded": [],
+ "errors": []
+}
