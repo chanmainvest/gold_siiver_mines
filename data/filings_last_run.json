@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-10T07:47:23+00:00",
+ "run_at": "2026-12-14T15:59:38+00:00",
  "mode": "incremental",
  "dry_run": false,
  "matched": 74,
@@ -807,7 +807,243 @@
    ]
   }
  ],
- "new_filings": [],
- "downloaded": [],
+ "new_filings": [
+  {
+   "company": "Aya Gold & Silver Inc.",
+   "tickers": "AYA",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001628280-26-078307"
+  },
+  {
+   "company": "Barrick Mining Corporation",
+   "tickers": "B,ABX",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001193125-26-494641"
+  },
+  {
+   "company": "Caledonia Mining Corporation Plc",
+   "tickers": "CMCL",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001683168-26-009423"
+  },
+  {
+   "company": "Collective Mining Ltd.",
+   "tickers": "CNL",
+   "form": "6-K",
+   "filing_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "accession": "0001279569-26-001144"
+  },
+  {
+   "company": "Collective Mining Ltd.",
+   "tickers": "CNL",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001279569-26-001140"
+  },
+  {
+   "company": "Eldorado Gold Corporation",
+   "tickers": "EGO,ELD",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-10",
+   "accession": "0001104659-26-136296"
+  },
+  {
+   "company": "Fortuna Mining Corp.",
+   "tickers": "FSM,FVI",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001104659-26-136166"
+  },
+  {
+   "company": "Harmony Gold Mining Company Limited",
+   "tickers": "HMY",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001628280-26-078287"
+  },
+  {
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001062993-26-006477"
+  },
+  {
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001062993-26-006467"
+  },
+  {
+   "company": "OceanaGold Corporation",
+   "tickers": "OGC,OCANF",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001279569-26-001142"
+  },
+  {
+   "company": "U.S. Gold Corp",
+   "tickers": "USAU",
+   "form": "10-Q",
+   "filing_date": "2026-12-14",
+   "report_date": "2026-10-31",
+   "accession": "0001493152-26-056505"
+  },
+  {
+   "company": "Vizsla Silver Corp.",
+   "tickers": "VZLA",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-10-31",
+   "accession": "0001062993-26-006492"
+  }
+ ],
+ "downloaded": [
+  {
+   "company": "Aya Gold & Silver Inc.",
+   "tickers": "AYA",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001628280-26-078307",
+   "path": "reports/AYA/2026-12-10_6-K_0001628280-26-078307.txt",
+   "bytes": 12817
+  },
+  {
+   "company": "Barrick Mining Corporation",
+   "tickers": "B,ABX",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001193125-26-494641",
+   "path": "reports/B/2026-12-11_6-K_0001193125-26-494641.txt",
+   "bytes": 10220
+  },
+  {
+   "company": "Caledonia Mining Corporation Plc",
+   "tickers": "CMCL",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001683168-26-009423",
+   "path": "reports/CMCL/2026-12-11_6-K_0001683168-26-009423.txt",
+   "bytes": 13139
+  },
+  {
+   "company": "Collective Mining Ltd.",
+   "tickers": "CNL",
+   "form": "6-K",
+   "filing_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "accession": "0001279569-26-001144",
+   "path": "reports/CNL/2026-12-14_6-K_0001279569-26-001144.txt",
+   "bytes": 12024
+  },
+  {
+   "company": "Collective Mining Ltd.",
+   "tickers": "CNL",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001279569-26-001140",
+   "path": "reports/CNL/2026-12-10_6-K_0001279569-26-001140.txt",
+   "bytes": 12024
+  },
+  {
+   "company": "Eldorado Gold Corporation",
+   "tickers": "EGO,ELD",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-10",
+   "accession": "0001104659-26-136296",
+   "path": "reports/EGO/2026-12-11_6-K_0001104659-26-136296.txt",
+   "bytes": 9116
+  },
+  {
+   "company": "Fortuna Mining Corp.",
+   "tickers": "FSM,FVI",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001104659-26-136166",
+   "path": "reports/FSM/2026-12-10_6-K_0001104659-26-136166.txt",
+   "bytes": 8265
+  },
+  {
+   "company": "Harmony Gold Mining Company Limited",
+   "tickers": "HMY",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001628280-26-078287",
+   "path": "reports/HMY/2026-12-10_6-K_0001628280-26-078287.txt",
+   "bytes": 14796
+  },
+  {
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001062993-26-006477",
+   "path": "reports/IAG/2026-12-10_6-K_0001062993-26-006477.txt",
+   "bytes": 5136
+  },
+  {
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
+   "form": "6-K",
+   "filing_date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "accession": "0001062993-26-006467",
+   "path": "reports/IAG/2026-12-10_6-K_0001062993-26-006467.txt",
+   "bytes": 5136
+  },
+  {
+   "company": "OceanaGold Corporation",
+   "tickers": "OGC,OCANF",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-12-11",
+   "accession": "0001279569-26-001142",
+   "path": "reports/OGC/2026-12-11_6-K_0001279569-26-001142.txt",
+   "bytes": 11033
+  },
+  {
+   "company": "U.S. Gold Corp",
+   "tickers": "USAU",
+   "form": "10-Q",
+   "filing_date": "2026-12-14",
+   "report_date": "2026-10-31",
+   "accession": "0001493152-26-056505",
+   "path": "reports/USAU/2026-12-14_10-Q_0001493152-26-056505.txt",
+   "bytes": 1101536
+  },
+  {
+   "company": "Vizsla Silver Corp.",
+   "tickers": "VZLA",
+   "form": "6-K",
+   "filing_date": "2026-12-11",
+   "report_date": "2026-10-31",
+   "accession": "0001062993-26-006492",
+   "path": "reports/VZLA/2026-12-11_6-K_0001062993-26-006492.txt",
+   "bytes": 5976
+  }
+ ],
  "errors": []
 }
