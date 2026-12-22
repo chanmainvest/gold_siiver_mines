@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EDGAR ticker->CIK map cache (monitor re-downloads on its 7-day refresh; weekly reorder churn)
+data/edgar_company_tickers.json
