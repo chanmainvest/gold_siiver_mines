@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T15:59:20+00:00",
+ "run_at": "2026-12-28T15:59:05+00:00",
  "mode": "incremental",
  "dry_run": false,
  "matched": 74,
@@ -799,402 +799,294 @@
  ],
  "new_filings": [
   {
-   "company": "Agnico Eagle Mines Limited",
-   "tickers": "AEM",
+   "company": "Allied Gold Corporation",
+   "tickers": "AAUC",
    "form": "6-K",
-   "filing_date": "2026-12-18",
-   "report_date": "2026-12-18",
-   "accession": "0001104659-26-139039"
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001171843-26-008262"
   },
   {
    "company": "First Majestic Silver Corp.",
    "tickers": "AG",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006563"
+   "filing_date": "2026-12-28",
+   "report_date": "2026-12-28",
+   "accession": "0001193125-26-509105"
+  },
+  {
+   "company": "First Majestic Silver Corp.",
+   "tickers": "AG",
+   "form": "6-K",
+   "filing_date": "2026-12-23",
+   "report_date": "2027-02-25",
+   "accession": "0001176256-26-000106"
+  },
+  {
+   "company": "Alamos Gold Inc.",
+   "tickers": "AGI",
+   "form": "6-K",
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001178819-26-000104"
+  },
+  {
+   "company": "Aura Minerals Inc.",
+   "tickers": "AUGO",
+   "form": "6-K",
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001171843-26-008243"
   },
   {
    "company": "Gold X2 Mining Inc.",
    "tickers": "AUXX",
    "form": "6-K",
-   "filing_date": "2026-12-17",
-   "report_date": "2026-12-17",
-   "accession": "0001062993-26-006586"
-  },
-  {
-   "company": "Barrick Mining Corporation",
-   "tickers": "B,ABX",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-18",
-   "accession": "0001193125-26-503477"
-  },
-  {
-   "company": "Caledonia Mining Corporation Plc",
-   "tickers": "CMCL",
-   "form": "6-K",
-   "filing_date": "2026-12-18",
-   "report_date": "2026-11-05",
-   "accession": "0001683168-26-009627"
-  },
-  {
-   "company": "Collective Mining Ltd.",
-   "tickers": "CNL",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-15",
-   "accession": "0001279569-26-001154"
-  },
-  {
-   "company": "DRDGOLD Limited",
-   "tickers": "DRD",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001628280-26-080555"
-  },
-  {
-   "company": "Elemental Royalty Corp.",
-   "tickers": "ELE",
-   "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006576"
-  },
-  {
-   "company": "Elemental Royalty Corp.",
-   "tickers": "ELE",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-15",
-   "accession": "0001062993-26-006539"
+   "filing_date": "2026-12-28",
+   "report_date": "2026-12-28",
+   "accession": "0001104659-26-140793"
   },
   {
    "company": "Endeavour Silver Corp.",
    "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001171843-26-008075"
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-15",
+   "accession": "0001062993-26-006677"
   },
   {
-   "company": "GoldMining Inc.",
-   "tickers": "GOLD,GLDG",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-31",
-   "accession": "0001437749-26-039777"
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001171843-26-008233"
   },
   {
-   "company": "Metalla Royalty & Streaming Ltd.",
-   "tickers": "MTA",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006569"
+   "filing_date": "2026-12-22",
+   "report_date": "2026-11-17",
+   "accession": "0001062993-26-006661"
   },
   {
-   "company": "New Found Gold Corp.",
-   "tickers": "NFG,NFGC",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
+   "form": "6-K",
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-21",
+   "accession": "0001062993-26-006641"
+  },
+  {
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
    "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001062993-26-006622"
+   "report_date": "2026-12-11",
+   "accession": "0001062993-26-006636"
   },
   {
-   "company": "OceanaGold Corporation",
-   "tickers": "OGC,OCANF",
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
    "form": "6-K",
-   "filing_date": "2026-12-17",
-   "report_date": "2026-12-17",
-   "accession": "0001279569-26-001166"
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001062993-26-006672"
   },
   {
-   "company": "OceanaGold Corporation",
-   "tickers": "OGC,OCANF",
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
    "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-14",
-   "accession": "0001279569-26-001148"
+   "filing_date": "2026-12-23",
+   "report_date": "2026-10-31",
+   "accession": "0001062993-26-006668"
   },
   {
-   "company": "Osisko Gold Group Inc.",
-   "tickers": "OGG",
+   "company": "Mako Mining Corp.",
+   "tickers": "MKO,MAKO",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-15",
-   "accession": "0001171843-26-008074"
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001062993-26-006662"
   },
   {
-   "company": "Silvercorp Metals Inc.",
-   "tickers": "SVM",
+   "company": "Seabridge Gold Inc.",
+   "tickers": "SA",
    "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-14",
-   "accession": "0001279569-26-001150"
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001062993-26-006675"
   },
   {
-   "company": "Americas Gold and Silver Corporation",
-   "tickers": "USA,USAS",
+   "company": "Skeena Gold + Silver",
+   "tickers": "SKE",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006565"
-  },
-  {
-   "company": "Versamet Royalties Corp.",
-   "tickers": "VMET",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-14",
-   "accession": "0001104659-26-137085"
-  },
-  {
-   "company": "Vox Royalty Corp.",
-   "tickers": "VOXR",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001654954-26-010676"
-  },
-  {
-   "company": "Western Copper and Gold Corporation",
-   "tickers": "WRN",
-   "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-15",
-   "accession": "0001062993-26-006573"
-  },
-  {
-   "company": "Western Copper and Gold Corporation",
-   "tickers": "WRN",
-   "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-10",
-   "accession": "0001062993-26-006514"
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001171843-26-008212"
   }
  ],
  "downloaded": [
   {
-   "company": "Agnico Eagle Mines Limited",
-   "tickers": "AEM",
+   "company": "Allied Gold Corporation",
+   "tickers": "AAUC",
    "form": "6-K",
-   "filing_date": "2026-12-18",
-   "report_date": "2026-12-18",
-   "accession": "0001104659-26-139039",
-   "path": "reports/AEM/2026-12-18_6-K_0001104659-26-139039.txt",
-   "bytes": 12870
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001171843-26-008262",
+   "path": "reports/AAUC/2026-12-23_6-K_0001171843-26-008262.txt",
+   "bytes": 6907
   },
   {
    "company": "First Majestic Silver Corp.",
    "tickers": "AG",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006563",
-   "path": "reports/AG/2026-12-16_6-K_0001062993-26-006563.txt",
-   "bytes": 5198
+   "filing_date": "2026-12-28",
+   "report_date": "2026-12-28",
+   "accession": "0001193125-26-509105",
+   "path": "reports/AG/2026-12-28_6-K_0001193125-26-509105.txt",
+   "bytes": 10823
+  },
+  {
+   "company": "First Majestic Silver Corp.",
+   "tickers": "AG",
+   "form": "6-K",
+   "filing_date": "2026-12-23",
+   "report_date": "2027-02-25",
+   "accession": "0001176256-26-000106",
+   "path": "reports/AG/2026-12-23_6-K_0001176256-26-000106.txt",
+   "bytes": 5186
+  },
+  {
+   "company": "Alamos Gold Inc.",
+   "tickers": "AGI",
+   "form": "6-K",
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001178819-26-000104",
+   "path": "reports/AGI/2026-12-22_6-K_0001178819-26-000104.txt",
+   "bytes": 14780
+  },
+  {
+   "company": "Aura Minerals Inc.",
+   "tickers": "AUGO",
+   "form": "6-K",
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001171843-26-008243",
+   "path": "reports/AUGO/2026-12-23_6-K_0001171843-26-008243.txt",
+   "bytes": 6257
   },
   {
    "company": "Gold X2 Mining Inc.",
    "tickers": "AUXX",
    "form": "6-K",
-   "filing_date": "2026-12-17",
-   "report_date": "2026-12-17",
-   "accession": "0001062993-26-006586",
-   "path": "reports/AUXX/2026-12-17_6-K_0001062993-26-006586.txt",
-   "bytes": 4726
-  },
-  {
-   "company": "Barrick Mining Corporation",
-   "tickers": "B,ABX",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-18",
-   "accession": "0001193125-26-503477",
-   "path": "reports/B/2026-12-21_6-K_0001193125-26-503477.txt",
-   "bytes": 9975
-  },
-  {
-   "company": "Caledonia Mining Corporation Plc",
-   "tickers": "CMCL",
-   "form": "6-K",
-   "filing_date": "2026-12-18",
-   "report_date": "2026-11-05",
-   "accession": "0001683168-26-009627",
-   "path": "reports/CMCL/2026-12-18_6-K_0001683168-26-009627.txt",
-   "bytes": 14684
-  },
-  {
-   "company": "Collective Mining Ltd.",
-   "tickers": "CNL",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-15",
-   "accession": "0001279569-26-001154",
-   "path": "reports/CNL/2026-12-15_6-K_0001279569-26-001154.txt",
-   "bytes": 12017
-  },
-  {
-   "company": "DRDGOLD Limited",
-   "tickers": "DRD",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001628280-26-080555",
-   "path": "reports/DRD/2026-12-21_6-K_0001628280-26-080555.txt",
-   "bytes": 77286
-  },
-  {
-   "company": "Elemental Royalty Corp.",
-   "tickers": "ELE",
-   "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006576",
-   "path": "reports/ELE/2026-12-16_6-K_0001062993-26-006576.txt",
-   "bytes": 4623
-  },
-  {
-   "company": "Elemental Royalty Corp.",
-   "tickers": "ELE",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-15",
-   "accession": "0001062993-26-006539",
-   "path": "reports/ELE/2026-12-15_6-K_0001062993-26-006539.txt",
-   "bytes": 4623
+   "filing_date": "2026-12-28",
+   "report_date": "2026-12-28",
+   "accession": "0001104659-26-140793",
+   "path": "reports/AUXX/2026-12-28_6-K_0001104659-26-140793.txt",
+   "bytes": 10800
   },
   {
    "company": "Endeavour Silver Corp.",
    "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001171843-26-008075",
-   "path": "reports/EXK/2026-12-16_6-K_0001171843-26-008075.txt",
-   "bytes": 6138
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-15",
+   "accession": "0001062993-26-006677",
+   "path": "reports/EXK/2026-12-23_6-K_0001062993-26-006677.txt",
+   "bytes": 6212
   },
   {
-   "company": "GoldMining Inc.",
-   "tickers": "GOLD,GLDG",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-31",
-   "accession": "0001437749-26-039777",
-   "path": "reports/GOLD/2026-12-15_6-K_0001437749-26-039777.txt",
-   "bytes": 9465
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001171843-26-008233",
+   "path": "reports/EXK/2026-12-22_6-K_0001171843-26-008233.txt",
+   "bytes": 6136
   },
   {
-   "company": "Metalla Royalty & Streaming Ltd.",
-   "tickers": "MTA",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006569",
-   "path": "reports/MTA/2026-12-16_6-K_0001062993-26-006569.txt",
-   "bytes": 4941
+   "filing_date": "2026-12-22",
+   "report_date": "2026-11-17",
+   "accession": "0001062993-26-006661",
+   "path": "reports/EXK/2026-12-22_6-K_0001062993-26-006661.txt",
+   "bytes": 7816
   },
   {
-   "company": "New Found Gold Corp.",
-   "tickers": "NFG,NFGC",
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
+   "form": "6-K",
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-21",
+   "accession": "0001062993-26-006641",
+   "path": "reports/EXK/2026-12-22_6-K_0001062993-26-006641.txt",
+   "bytes": 4954
+  },
+  {
+   "company": "Endeavour Silver Corp.",
+   "tickers": "EXK,EDR",
    "form": "6-K",
    "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001062993-26-006622",
-   "path": "reports/NFG/2026-12-21_6-K_0001062993-26-006622.txt",
-   "bytes": 5173
+   "report_date": "2026-12-11",
+   "accession": "0001062993-26-006636",
+   "path": "reports/EXK/2026-12-21_6-K_0001062993-26-006636.txt",
+   "bytes": 4724
   },
   {
-   "company": "OceanaGold Corporation",
-   "tickers": "OGC,OCANF",
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
    "form": "6-K",
-   "filing_date": "2026-12-17",
-   "report_date": "2026-12-17",
-   "accession": "0001279569-26-001166",
-   "path": "reports/OGC/2026-12-17_6-K_0001279569-26-001166.txt",
-   "bytes": 11026
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001062993-26-006672",
+   "path": "reports/IAG/2026-12-23_6-K_0001062993-26-006672.txt",
+   "bytes": 4951
   },
   {
-   "company": "OceanaGold Corporation",
-   "tickers": "OGC,OCANF",
+   "company": "IAMGOLD Corporation",
+   "tickers": "IAG",
    "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-14",
-   "accession": "0001279569-26-001148",
-   "path": "reports/OGC/2026-12-14_6-K_0001279569-26-001148.txt",
-   "bytes": 11026
+   "filing_date": "2026-12-23",
+   "report_date": "2026-10-31",
+   "accession": "0001062993-26-006668",
+   "path": "reports/IAG/2026-12-23_6-K_0001062993-26-006668.txt",
+   "bytes": 6321
   },
   {
-   "company": "Osisko Gold Group Inc.",
-   "tickers": "OGG",
+   "company": "Mako Mining Corp.",
+   "tickers": "MKO,MAKO",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-15",
-   "accession": "0001171843-26-008074",
-   "path": "reports/OGG/2026-12-16_6-K_0001171843-26-008074.txt",
-   "bytes": 6140
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001062993-26-006662",
+   "path": "reports/MKO/2026-12-22_6-K_0001062993-26-006662.txt",
+   "bytes": 4636
   },
   {
-   "company": "Silvercorp Metals Inc.",
-   "tickers": "SVM",
+   "company": "Seabridge Gold Inc.",
+   "tickers": "SA",
    "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-14",
-   "accession": "0001279569-26-001150",
-   "path": "reports/SVM/2026-12-14_6-K_0001279569-26-001150.txt",
-   "bytes": 8512
+   "filing_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "accession": "0001062993-26-006675",
+   "path": "reports/SA/2026-12-23_6-K_0001062993-26-006675.txt",
+   "bytes": 5284
   },
   {
-   "company": "Americas Gold and Silver Corporation",
-   "tickers": "USA,USAS",
+   "company": "Skeena Gold + Silver",
+   "tickers": "SKE",
    "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-16",
-   "accession": "0001062993-26-006565",
-   "path": "reports/USA/2026-12-16_6-K_0001062993-26-006565.txt",
-   "bytes": 4985
-  },
-  {
-   "company": "Versamet Royalties Corp.",
-   "tickers": "VMET",
-   "form": "6-K",
-   "filing_date": "2026-12-15",
-   "report_date": "2026-12-14",
-   "accession": "0001104659-26-137085",
-   "path": "reports/VMET/2026-12-15_6-K_0001104659-26-137085.txt",
-   "bytes": 10269
-  },
-  {
-   "company": "Vox Royalty Corp.",
-   "tickers": "VOXR",
-   "form": "6-K",
-   "filing_date": "2026-12-21",
-   "report_date": "2026-12-21",
-   "accession": "0001654954-26-010676",
-   "path": "reports/VOXR/2026-12-21_6-K_0001654954-26-010676.txt",
-   "bytes": 12565
-  },
-  {
-   "company": "Western Copper and Gold Corporation",
-   "tickers": "WRN",
-   "form": "6-K",
-   "filing_date": "2026-12-16",
-   "report_date": "2026-12-15",
-   "accession": "0001062993-26-006573",
-   "path": "reports/WRN/2026-12-16_6-K_0001062993-26-006573.txt",
-   "bytes": 5178
-  },
-  {
-   "company": "Western Copper and Gold Corporation",
-   "tickers": "WRN",
-   "form": "6-K",
-   "filing_date": "2026-12-14",
-   "report_date": "2026-12-10",
-   "accession": "0001062993-26-006514",
-   "path": "reports/WRN/2026-12-14_6-K_0001062993-26-006514.txt",
-   "bytes": 5029
+   "filing_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "accession": "0001171843-26-008212",
+   "path": "reports/SKE/2026-12-22_6-K_0001171843-26-008212.txt",
+   "bytes": 6232
   }
  ],
  "errors": []

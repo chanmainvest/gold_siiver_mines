@@ -282,9 +282,15 @@
      "filing_date": "2025-08-07",
      "report_date": "2025-06-30",
      "downloaded": false
+    },
+    "0001171843-26-008262": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-12-23",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AEM": {
    "company": "Agnico Eagle Mines Limited",
@@ -3448,7 +3454,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AG": {
    "company": "First Majestic Silver Corp.",
@@ -6166,9 +6172,21 @@
      "filing_date": "2026-12-16",
      "report_date": "2026-12-16",
      "downloaded": true
+    },
+    "0001193125-26-509105": {
+     "form": "6-K",
+     "filing_date": "2026-12-28",
+     "report_date": "2026-12-28",
+     "downloaded": true
+    },
+    "0001176256-26-000106": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2027-02-25",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AGI": {
    "company": "Alamos Gold Inc.",
@@ -9552,9 +9570,15 @@
      "filing_date": "2002-10-09",
      "report_date": "2002-08-31",
      "downloaded": false
+    },
+    "0001178819-26-000104": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-12-22",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "ARIS": {
    "company": "Aris Mining Corporation",
@@ -10204,7 +10228,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "ASM": {
    "company": "Avino Silver & Gold Mines Ltd.",
@@ -14388,7 +14412,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AU": {
    "company": "AngloGold Ashanti plc",
@@ -15194,7 +15218,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AUGO": {
    "company": "Aura Minerals Inc.",
@@ -15548,9 +15572,15 @@
      "filing_date": "2025-07-17",
      "report_date": "2025-07-17",
      "downloaded": false
+    },
+    "0001171843-26-008243": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-12-23",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AUXX": {
    "company": "Gold X2 Mining Inc.",
@@ -15658,9 +15688,15 @@
      "filing_date": "2026-12-17",
      "report_date": "2026-12-17",
      "downloaded": true
+    },
+    "0001104659-26-140793": {
+     "form": "6-K",
+     "filing_date": "2026-12-28",
+     "report_date": "2026-12-28",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "AYA": {
    "company": "Aya Gold & Silver Inc.",
@@ -15818,7 +15854,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "B,ABX": {
    "company": "Barrick Mining Corporation",
@@ -17734,7 +17770,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "BTG": {
    "company": "B2Gold Corp.",
@@ -20550,7 +20586,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "BVN": {
    "company": "Compa\u00f1\u00eda de Minas Buenaventura S.A.A.",
@@ -23228,7 +23264,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "CDE": {
    "company": "Coeur Mining, Inc.",
@@ -23536,7 +23572,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "CG,CGAU": {
    "company": "Centerra Gold Inc.",
@@ -24708,7 +24744,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "CMCL": {
    "company": "Caledonia Mining Corporation Plc",
@@ -30116,7 +30152,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "CNL": {
    "company": "Collective Mining Ltd.",
@@ -30922,7 +30958,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "CTGO": {
    "company": "Contango Ore, Inc.",
@@ -31362,7 +31398,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "DC": {
    "company": "Dakota Gold Corp.",
@@ -31478,7 +31514,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "DRD": {
    "company": "DRDGOLD Limited",
@@ -35278,7 +35314,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "EGO,ELD": {
    "company": "Eldorado Gold Corporation",
@@ -40116,7 +40152,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "ELE": {
    "company": "Elemental Royalty Corp.",
@@ -40442,7 +40478,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "EQX": {
    "company": "Equinox Gold Corp.",
@@ -42424,7 +42460,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "EXK,EDR": {
    "company": "Endeavour Silver Corp.",
@@ -47338,9 +47374,39 @@
      "filing_date": "2026-12-16",
      "report_date": "2026-12-16",
      "downloaded": true
+    },
+    "0001062993-26-006677": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-12-15",
+     "downloaded": true
+    },
+    "0001171843-26-008233": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-12-22",
+     "downloaded": true
+    },
+    "0001062993-26-006661": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-11-17",
+     "downloaded": true
+    },
+    "0001062993-26-006641": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-12-21",
+     "downloaded": true
+    },
+    "0001062993-26-006636": {
+     "form": "6-K",
+     "filing_date": "2026-12-21",
+     "report_date": "2026-12-11",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "FNV": {
    "company": "Franco-Nevada Corporation",
@@ -49034,7 +49100,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "FSM,FVI": {
    "company": "Fortuna Mining Corp.",
@@ -52336,7 +52402,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "GAU": {
    "company": "Galiano Gold Inc.",
@@ -55434,7 +55500,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "GFI": {
    "company": "Gold Fields Limited",
@@ -60458,7 +60524,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "GOLD,GLDG": {
    "company": "GoldMining Inc.",
@@ -61474,7 +61540,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "GROY": {
    "company": "Gold Royalty Corp.",
@@ -62508,7 +62574,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "HL": {
    "company": "Hecla Mining Company",
@@ -62876,7 +62942,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "HMY": {
    "company": "Harmony Gold Mining Company Limited",
@@ -67924,7 +67990,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "HSLV": {
    "company": "Highlander Silver Corp.",
@@ -68046,7 +68112,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "HYMC": {
    "company": "Hycroft Mining Holding Corporation",
@@ -68276,7 +68342,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "IAG": {
    "company": "IAMGOLD Corporation",
@@ -73550,9 +73616,21 @@
      "filing_date": "2026-12-10",
      "report_date": "2026-12-10",
      "downloaded": true
+    },
+    "0001062993-26-006672": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-12-23",
+     "downloaded": true
+    },
+    "0001062993-26-006668": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-10-31",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "IAUX,IAU": {
    "company": "i-80 Gold Corp.",
@@ -74142,7 +74220,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "IDR": {
    "company": "Idaho Strategic Resources, Inc.",
@@ -74636,7 +74714,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "ITRG": {
    "company": "Integra Resources Corp.",
@@ -75940,7 +76018,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "KGC": {
    "company": "Kinross Gold Corporation",
@@ -80532,7 +80610,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "MKO,MAKO": {
    "company": "Mako Mining Corp.",
@@ -80670,9 +80748,15 @@
      "filing_date": "2026-03-27",
      "report_date": "2026-03-24",
      "downloaded": false
+    },
+    "0001062993-26-006662": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-12-22",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "MTA": {
    "company": "Metalla Royalty & Streaming Ltd.",
@@ -81820,7 +81904,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "MUX": {
    "company": "McEwen Inc",
@@ -82302,7 +82386,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "NEM": {
    "company": "Newmont Corporation",
@@ -82502,7 +82586,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "NEWP": {
    "company": "New Pacific Metals Corp.",
@@ -83416,7 +83500,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "NFG,NFGC": {
    "company": "New Found Gold Corp.",
@@ -85086,7 +85170,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "NG": {
    "company": "NOVAGOLD Resources Inc.",
@@ -85328,7 +85412,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "OGC,OCANF": {
    "company": "OceanaGold Corporation",
@@ -85468,7 +85552,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "OGG": {
    "company": "Osisko Gold Group Inc.",
@@ -86724,7 +86808,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "OR": {
    "company": "OR Royalties Inc.",
@@ -88610,7 +88694,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "PAAS": {
    "company": "Pan American Silver Corp.",
@@ -93106,7 +93190,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "PPTA": {
    "company": "Perpetua Resources Corp.",
@@ -93408,7 +93492,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "PZG": {
    "company": "Paramount Gold Nevada Corp.",
@@ -93698,7 +93782,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "RGLD": {
    "company": "Royal Gold, Inc.",
@@ -94066,14 +94150,14 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "RIO,RIOFF": {
    "company": "Rio2 Limited",
    "cik": 1743235,
    "ticker": "RIOFF",
    "seen": {},
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SA": {
    "company": "Seabridge Gold Inc.",
@@ -98357,9 +98441,15 @@
      "filing_date": "2004-04-08",
      "report_date": "2004-04-02",
      "downloaded": false
+    },
+    "0001062993-26-006675": {
+     "form": "6-K",
+     "filing_date": "2026-12-23",
+     "report_date": "2026-12-23",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SIND": {
    "company": "Sinda Ltd.",
@@ -98379,7 +98469,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SKE": {
    "company": "Skeena Gold + Silver",
@@ -99231,9 +99321,15 @@
      "filing_date": "2021-11-12",
      "report_date": "2021-11-12",
      "downloaded": false
+    },
+    "0001171843-26-008212": {
+     "form": "6-K",
+     "filing_date": "2026-12-22",
+     "report_date": "2026-12-22",
+     "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SSMR": {
    "company": "Sunshine Silver Mining & Refining Company",
@@ -99253,7 +99349,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SSRM": {
    "company": "SSR Mining Inc.",
@@ -101541,7 +101637,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SVM": {
    "company": "Silvercorp Metals Inc.",
@@ -104747,14 +104843,14 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "SXGC,SX2,SXGCF": {
    "company": "Southern Cross Gold Consolidated Ltd.",
    "cik": 1622629,
    "ticker": "SXGCF",
    "seen": {},
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "TFPM": {
    "company": "Triple Flag Precious Metals Corp.",
@@ -105494,7 +105590,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "ITH,THM": {
    "company": "International Tower Hill Mines Ltd.",
@@ -107524,7 +107620,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "TMQ": {
    "company": "Trilogy Metals Inc",
@@ -107838,7 +107934,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "TRX": {
    "company": "TRX Gold Corporation",
@@ -111512,7 +111608,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "USA,USAS": {
    "company": "Americas Gold and Silver Corporation",
@@ -113236,7 +113332,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "USAU": {
    "company": "U.S. Gold Corp",
@@ -113850,7 +113946,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "VGZ": {
    "company": "Vista Gold Corp.",
@@ -114272,7 +114368,7 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "VMET": {
    "company": "Versamet Royalties Corp.",
@@ -114364,7 +114460,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "VOXR": {
    "company": "Vox Royalty Corp.",
@@ -115128,7 +115224,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "VZLA": {
    "company": "Vizsla Silver Corp.",
@@ -116480,7 +116576,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "WPM": {
    "company": "Wheaton Precious Metals Corp.",
@@ -120118,14 +120214,14 @@
      "downloaded": false
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "WRLG,WRLGF,UJO": {
    "company": "West Red Lake Gold Mines Ltd.",
    "cik": 1733968,
    "ticker": "WRLGF",
    "seen": {},
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   },
   "WRN": {
    "company": "Western Copper and Gold Corporation",
@@ -122629,7 +122725,7 @@
      "downloaded": true
     }
    },
-   "last_checked": "2026-12-21T15:59:20+00:00"
+   "last_checked": "2026-12-28T15:59:05+00:00"
   }
  },
  "unmatched": [
